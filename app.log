@@ -1,0 +1,340 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-06-30T02:42:51.648-05:00  INFO 17716 --- [billetera] [           main] c.b.billetera.BilleteraApplication       : Starting BilleteraApplication using Java 17.0.19 with PID 17716 (C:\Users\user\Documents\billetera\target\classes started by user in C:\Users\user\Documents\billetera)
+2026-06-30T02:42:51.667-05:00  INFO 17716 --- [billetera] [           main] c.b.billetera.BilleteraApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-30T02:42:54.639-05:00  INFO 17716 --- [billetera] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-30T02:42:54.895-05:00  INFO 17716 --- [billetera] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 219 ms. Found 3 JPA repository interfaces.
+2026-06-30T02:42:55.666-05:00  INFO 17716 --- [billetera] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f52ac410-2cd7-3b93-8f16-e1b8ea2ef58a
+2026-06-30T02:42:57.214-05:00  INFO 17716 --- [billetera] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 9092 (http)
+2026-06-30T02:42:57.257-05:00  INFO 17716 --- [billetera] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-30T02:42:57.258-05:00  INFO 17716 --- [billetera] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-06-30T02:42:57.422-05:00  INFO 17716 --- [billetera] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5548 ms
+2026-06-30T02:42:58.225-05:00  INFO 17716 --- [billetera] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-30T02:42:58.392-05:00  INFO 17716 --- [billetera] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-06-30T02:42:59.853-05:00  INFO 17716 --- [billetera] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-30T02:42:59.957-05:00  INFO 17716 --- [billetera] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-30T02:43:00.729-05:00  INFO 17716 --- [billetera] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@21ab919c
+2026-06-30T02:43:00.733-05:00  INFO 17716 --- [billetera] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-30T02:43:00.938-05:00  INFO 17716 --- [billetera] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/billetera?createDatabaseIfNotExist=true&serverTimezone=UTC&useSSL=false]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: billetera/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-30T02:43:03.913-05:00  INFO 17716 --- [billetera] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-30T02:43:04.131-05:00  INFO 17716 --- [billetera] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-30T02:43:04.387-05:00  INFO 17716 --- [billetera] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-30T02:43:06.926-05:00  WARN 17716 --- [billetera] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-30T02:43:08.770-05:00  INFO 17716 --- [billetera] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-06-30T02:43:08.977-05:00  INFO 17716 --- [billetera] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 9092 (http) with context path '/api/v1'
+2026-06-30T02:43:09.279-05:00  INFO 17716 --- [billetera] [           main] c.b.billetera.BilleteraApplication       : Started BilleteraApplication in 20.085 seconds (process running for 22.133)
+2026-06-30T02:51:29.099-05:00  INFO 17716 --- [billetera] [nio-9092-exec-1] o.a.c.c.C.[.[localhost].[/api/v1]        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-30T02:51:29.100-05:00  INFO 17716 --- [billetera] [nio-9092-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-30T02:51:29.104-05:00  INFO 17716 --- [billetera] [nio-9092-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.celular,
+        c1_0.documento,
+        c1_0.email,
+        c1_0.nombres 
+    from
+        cliente c1_0 
+    where
+        c1_0.documento=? 
+        and c1_0.celular=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.cliente_id,
+        b1_0.saldo 
+    from
+        billetera b1_0 
+    where
+        b1_0.cliente_id=?
+Hibernate: 
+    insert 
+    into
+        transaccion_pendiente
+        (cliente_id, estado, expiracion, session_id, token, valor) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2026-06-30T02:51:32.392-05:00 ERROR 17716 --- [billetera] [nio-9092-exec-1] c.b.billetera.service.EmailService       : Error Feign al enviar correo: [403 Forbidden] during [POST] to [https://api.mailgun.net/v3/sandboxe06237698f8f4965aac48d8a78398093.mailgun.org/messages?from=noreply%40sandboxe06237698f8f4965aac48d8a78398093.mailgun.org&to=fsanchezr2002%40gmail.com&subject=C%C3%B3digo%20de%20confirmaci%C3%B3n&text=Tu%20c%C3%B3digo%20es%3A%20197699] [MailgunIntercom#enviarCorreo(String,String,String,String,String,String)]: [{"message":"Domain sandboxe06237698f8f4965aac48d8a78398093.mailgun.org is not allowed to send: Free accounts are for test purposes only. Please upgrade or add the address to your authorized recipients."}
+]
+
+feign.FeignException$Forbidden: [403 Forbidden] during [POST] to [https://api.mailgun.net/v3/sandboxe06237698f8f4965aac48d8a78398093.mailgun.org/messages?from=noreply%40sandboxe06237698f8f4965aac48d8a78398093.mailgun.org&to=fsanchezr2002%40gmail.com&subject=C%C3%B3digo%20de%20confirmaci%C3%B3n&text=Tu%20c%C3%B3digo%20es%3A%20197699] [MailgunIntercom#enviarCorreo(String,String,String,String,String,String)]: [{"message":"Domain sandboxe06237698f8f4965aac48d8a78398093.mailgun.org is not allowed to send: Free accounts are for test purposes only. Please upgrade or add the address to your authorized recipients."}
+]
+	at feign.FeignException.clientErrorStatus(FeignException.java:247) ~[feign-core-13.6.1.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:223) ~[feign-core-13.6.1.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:213) ~[feign-core-13.6.1.jar:na]
+	at feign.codec.ErrorDecoder$Default.decode(ErrorDecoder.java:103) ~[feign-core-13.6.1.jar:na]
+	at feign.InvocationContext.decodeError(InvocationContext.java:133) ~[feign-core-13.6.1.jar:na]
+	at feign.InvocationContext.proceed(InvocationContext.java:80) ~[feign-core-13.6.1.jar:na]
+	at feign.ResponseHandler.handleResponse(ResponseHandler.java:69) ~[feign-core-13.6.1.jar:na]
+	at feign.SynchronousMethodHandler.executeAndDecode(SynchronousMethodHandler.java:109) ~[feign-core-13.6.1.jar:na]
+	at feign.SynchronousMethodHandler.invoke(SynchronousMethodHandler.java:53) ~[feign-core-13.6.1.jar:na]
+	at feign.ReflectiveFeign$FeignInvocationHandler.invoke(ReflectiveFeign.java:104) ~[feign-core-13.6.1.jar:na]
+	at jdk.proxy2/jdk.proxy2.$Proxy163.enviarCorreo(Unknown Source) ~[na:na]
+	at com.billeteraADSO.billetera.service.EmailService.enviarToken(EmailService.java:39) ~[classes/:na]
+	at com.billeteraADSO.billetera.service.BilleteraService.pago(BilleteraService.java:103) ~[classes/:na]
+	at com.billeteraADSO.billetera.controller.BilleteraController.iniciarPago(BilleteraController.java:39) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.22.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.22.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-06-30T02:51:32.406-05:00 ERROR 17716 --- [billetera] [nio-9092-exec-1] c.b.billetera.service.BilleteraService   : No se pudo enviar el correo a fsanchezr2002@gmail.com: No se pudo enviar el correo
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.celular,
+        c1_0.documento,
+        c1_0.email,
+        c1_0.nombres 
+    from
+        cliente c1_0 
+    where
+        c1_0.documento=? 
+        and c1_0.celular=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.cliente_id,
+        b1_0.saldo 
+    from
+        billetera b1_0 
+    where
+        b1_0.cliente_id=?
+Hibernate: 
+    insert 
+    into
+        transaccion_pendiente
+        (cliente_id, estado, expiracion, session_id, token, valor) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2026-06-30T02:51:44.646-05:00 ERROR 17716 --- [billetera] [nio-9092-exec-3] c.b.billetera.service.EmailService       : Error Feign al enviar correo: [403 Forbidden] during [POST] to [https://api.mailgun.net/v3/sandboxe06237698f8f4965aac48d8a78398093.mailgun.org/messages?from=noreply%40sandboxe06237698f8f4965aac48d8a78398093.mailgun.org&to=fsanchezr2002%40gmail.com&subject=C%C3%B3digo%20de%20confirmaci%C3%B3n&text=Tu%20c%C3%B3digo%20es%3A%20732854] [MailgunIntercom#enviarCorreo(String,String,String,String,String,String)]: [{"message":"Domain sandboxe06237698f8f4965aac48d8a78398093.mailgun.org is not allowed to send: Free accounts are for test purposes only. Please upgrade or add the address to your authorized recipients."}
+]
+
+feign.FeignException$Forbidden: [403 Forbidden] during [POST] to [https://api.mailgun.net/v3/sandboxe06237698f8f4965aac48d8a78398093.mailgun.org/messages?from=noreply%40sandboxe06237698f8f4965aac48d8a78398093.mailgun.org&to=fsanchezr2002%40gmail.com&subject=C%C3%B3digo%20de%20confirmaci%C3%B3n&text=Tu%20c%C3%B3digo%20es%3A%20732854] [MailgunIntercom#enviarCorreo(String,String,String,String,String,String)]: [{"message":"Domain sandboxe06237698f8f4965aac48d8a78398093.mailgun.org is not allowed to send: Free accounts are for test purposes only. Please upgrade or add the address to your authorized recipients."}
+]
+	at feign.FeignException.clientErrorStatus(FeignException.java:247) ~[feign-core-13.6.1.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:223) ~[feign-core-13.6.1.jar:na]
+	at feign.FeignException.errorStatus(FeignException.java:213) ~[feign-core-13.6.1.jar:na]
+	at feign.codec.ErrorDecoder$Default.decode(ErrorDecoder.java:103) ~[feign-core-13.6.1.jar:na]
+	at feign.InvocationContext.decodeError(InvocationContext.java:133) ~[feign-core-13.6.1.jar:na]
+	at feign.InvocationContext.proceed(InvocationContext.java:80) ~[feign-core-13.6.1.jar:na]
+	at feign.ResponseHandler.handleResponse(ResponseHandler.java:69) ~[feign-core-13.6.1.jar:na]
+	at feign.SynchronousMethodHandler.executeAndDecode(SynchronousMethodHandler.java:109) ~[feign-core-13.6.1.jar:na]
+	at feign.SynchronousMethodHandler.invoke(SynchronousMethodHandler.java:53) ~[feign-core-13.6.1.jar:na]
+	at feign.ReflectiveFeign$FeignInvocationHandler.invoke(ReflectiveFeign.java:104) ~[feign-core-13.6.1.jar:na]
+	at jdk.proxy2/jdk.proxy2.$Proxy163.enviarCorreo(Unknown Source) ~[na:na]
+	at com.billeteraADSO.billetera.service.EmailService.enviarToken(EmailService.java:39) ~[classes/:na]
+	at com.billeteraADSO.billetera.service.BilleteraService.pago(BilleteraService.java:103) ~[classes/:na]
+	at com.billeteraADSO.billetera.controller.BilleteraController.iniciarPago(BilleteraController.java:39) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.22.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.8.jar:7.0.8]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.22.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.8.jar:7.0.8]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.22.jar:11.0.22]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-06-30T02:51:44.697-05:00 ERROR 17716 --- [billetera] [nio-9092-exec-3] c.b.billetera.service.BilleteraService   : No se pudo enviar el correo a fsanchezr2002@gmail.com: No se pudo enviar el correo
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.celular,
+        c1_0.documento,
+        c1_0.email,
+        c1_0.nombres 
+    from
+        cliente c1_0 
+    where
+        c1_0.documento=? 
+        and c1_0.celular=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.cliente_id,
+        b1_0.saldo 
+    from
+        billetera b1_0 
+    where
+        b1_0.cliente_id=?
+Hibernate: 
+    insert 
+    into
+        transaccion_pendiente
+        (cliente_id, estado, expiracion, session_id, token, valor) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2026-06-30T02:57:49.086-05:00  INFO 17716 --- [billetera] [nio-9092-exec-5] c.b.billetera.service.EmailService       : Correo enviado. ID: <20260630075747.28cbb095dca2f1d8@sandboxe06237698f8f4965aac48d8a78398093.mailgun.org>
+2026-06-30T02:57:49.087-05:00  INFO 17716 --- [billetera] [nio-9092-exec-5] c.b.billetera.service.BilleteraService   : Token enviado a cliente 12345678910 | sessionId: fc9b01c6-9a00-480e-99d0-b0b39eaafdc5
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.celular,
+        c1_0.documento,
+        c1_0.email,
+        c1_0.nombres 
+    from
+        cliente c1_0 
+    where
+        c1_0.documento=? 
+        and c1_0.celular=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.cliente_id,
+        b1_0.saldo 
+    from
+        billetera b1_0 
+    where
+        b1_0.cliente_id=?
+Hibernate: 
+    insert 
+    into
+        transaccion_pendiente
+        (cliente_id, estado, expiracion, session_id, token, valor) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2026-06-30T02:59:24.364-05:00  INFO 17716 --- [billetera] [nio-9092-exec-9] c.b.billetera.service.EmailService       : Correo enviado. ID: <20260630075922.fb7109a503c09071@sandboxe06237698f8f4965aac48d8a78398093.mailgun.org>
+2026-06-30T02:59:24.365-05:00  INFO 17716 --- [billetera] [nio-9092-exec-9] c.b.billetera.service.BilleteraService   : Token enviado a cliente 12345678910 | sessionId: b4d7eeb1-700c-4e66-83dc-f375220778e8
+Hibernate: 
+    select
+        c1_0.id,
+        c1_0.celular,
+        c1_0.documento,
+        c1_0.email,
+        c1_0.nombres 
+    from
+        cliente c1_0 
+    where
+        c1_0.documento=? 
+        and c1_0.celular=?
+Hibernate: 
+    select
+        b1_0.id,
+        b1_0.cliente_id,
+        b1_0.saldo 
+    from
+        billetera b1_0 
+    where
+        b1_0.cliente_id=?
+Hibernate: 
+    insert 
+    into
+        transaccion_pendiente
+        (cliente_id, estado, expiracion, session_id, token, valor) 
+    values
+        (?, ?, ?, ?, ?, ?)
+2026-06-30T02:59:49.490-05:00  INFO 17716 --- [billetera] [io-9092-exec-10] c.b.billetera.service.EmailService       : Correo enviado. ID: <20260630075948.3b553a3221d58592@sandboxe06237698f8f4965aac48d8a78398093.mailgun.org>
+2026-06-30T02:59:49.491-05:00  INFO 17716 --- [billetera] [io-9092-exec-10] c.b.billetera.service.BilleteraService   : Token enviado a cliente 12345678910 | sessionId: b2b39b65-c8b1-474b-86d9-d6f2f22a6ba2
+2026-06-30T06:51:02.086-05:00  WARN 17716 --- [billetera] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h29s506ms326µs500ns).
+2026-06-30T20:58:09.309-05:00  WARN 17716 --- [billetera] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14h7m16s489ms500µs300ns).
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.1.0:run (default-cli) on project billetera: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

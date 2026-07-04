@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: billetera
+  datasource:
+    url: jdbc:mysql://localhost:3306/billetera?createDatabaseIfNotExist=true&serverTimezone=UTC&useSSL=false
+    username: root
+    password: 12345
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        "[format_sql]": true
+
+mailgun:
+  base-url: https://api.mailgun.net/v3
+  domain: sandboxe06237698f8f4965aac48d8a78398093.mailgun.org
+  from: noreply@sandboxe06237698f8f4965aac48d8a78398093.mailgun.org
+  api-key: ${MAILGUN_API_KEY}
+
+feign:
+  client:
+    config:
+      mailgun-client:
+        connect-timeout: 5000
+        read-timeout: 10000
+
+server:
+  port: 9092
+  servlet:
+    context-path: /api/v1/
+
+logging:
+  level:
+    "[org.springframework]": INFO
+
+security:
+  jwt:
+    secret-key: WCrD7ZwsNH2yZx4d29X3522BEAYTjm7BiNJxi9xksjU=
+    token-expiration: 600000
